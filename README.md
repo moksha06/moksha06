@@ -59,13 +59,13 @@ I work where banking meets data: KYC testing automation, data migration and reco
 <tr>
 <td valign="top">
 <img src="assets/kyc.svg" width="44" align="left" alt="">
-<b>KYC agent lab</b> · <i>in progress</i><br>
-<sub>AI agents for client onboarding, sanctions screening and data reconciliation, with a human approval step and a test harness. Public and synthetic data only.</sub>
+<b><a href="https://github.com/moksha06/kyc-agent-lab">KYC agent lab</a></b> · Python · AI agents<br>
+<sub>Agents for onboarding, sanctions screening and migration reconciliation. The guardrails live in code, and a harness attacks them. <i>The harness caught a hole in my own design.</i></sub>
 </td>
 <td valign="top">
 <img src="assets/earnings.svg" width="44" align="left" alt="">
-<b>Earnings-call agent</b> · <i>in progress</i><br>
-<sub>Reads an earnings call and writes a one-page trade brief, for the PLTR and AVGO calls I actually watch.</sub>
+<b><a href="https://github.com/moksha06/earnings-call-agent">Earnings brief agent</a></b> · Python · AI agents<br>
+<sub>Turns an earnings report into a one-page brief, with every number fact-checked against SEC filings. Built for the PLTR and AVGO reports I actually watch.</sub>
 </td>
 </tr>
 </table>
